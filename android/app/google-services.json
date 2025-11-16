@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "764583264476",
+    "project_id": "lutsfirebase",
+    "storage_bucket": "lutsfirebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:764583264476:android:14fb27fc9eb07de4493419",
+        "android_client_info": {
+          "package_name": "com.example.colorgame"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "764583264476-ab94qukffmucadetcpsff5sl00036nev.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzQFSMbKLKkPYjo9qMH9vfUJgs1mtX6u8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "764583264476-ab94qukffmucadetcpsff5sl00036nev.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
